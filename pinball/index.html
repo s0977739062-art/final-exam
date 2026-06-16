@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zen Pinball</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #f5f5f7; font-family: -apple-system, sans-serif; }
+        canvas { background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 1.5rem; }
+    </style>
+</head>
+<body class="text-slate-900 min-h-screen flex flex-col items-center pt-16 px-6 antialiased">
+    
+    <div class="w-full max-w-md mb-6 flex justify-between items-center">
+        <a href="../index.html" class="text-xs text-gray-400 hover:text-black transition-colors">← 應用總覽</a>
+        <div class="text-sm font-medium text-gray-500">分數: <span id="scoreDisplay" class="text-black font-semibold">0</span></div>
+    </div>
+
+    <main class="w-full max-w-md flex flex-col items-center">
+        <canvas id="gameCanvas" width="400" height="500" class="w-full shadow-[0_4px_20px_rgba(0,0,0,0.02)]"></canvas>
+        
+        <div class="mt-6 flex flex-col items-center gap-2">
+            <button id="startBtn" class="bg-gray-950 hover:bg-black text-white text-xs font-medium py-2.5 px-8 rounded-full transition-all active:scale-95">
+                發射彈珠
+            </button>
+            <p class="text-[10px] text-gray-400 mt-2 text-center leading-relaxed">
+                左右移動滑鼠（或左右方向鍵）來控制底部擋板<br>
+                擊碎所有幾何核心以獲取高分
+            </p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

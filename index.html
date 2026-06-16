@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>samuel的 MyApps 應用總覽</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { 
+            background-color: #f5f5f7; /* Apple 招牌冷灰背景 */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+        }
+        /* Apple 物理懸浮感與工工美學陰影 */
+        .apple-card { 
+            background-color: #ffffff; 
+            transition: all 0.5s cubic-bezier(0.15, 0.83, 0.66, 1); 
+        }
+        /* 懸停時：往螢幕前方微飄，並投射出高階的柔和深陰影 */
+        .apple-card:hover { 
+            transform: translateY(-5px) scale(1.01); 
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.06); 
+        }
+        /* Apple 標準果凍藍按鈕 */
+        .apple-btn { 
+            background-color: #0071e3; 
+            transition: all 0.2s ease; 
+        }
+        .apple-btn:hover { 
+            background-color: #0077ed; 
+        }
+        .apple-btn:active { 
+            transform: scale(0.98); 
+        }
+    </style>
+</head>
+<body class="text-slate-950 min-h-screen flex flex-col justify-between antialiased selection:bg-blue-500 selection:text-white">
+
+    <nav class="sticky top-0 bg-white/80 backdrop-blur-md border-b border-gray-200/60 z-50">
+        <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between text-xs tracking-wide text-gray-800">
+            <div class="flex items-center gap-1 font-semibold text-sm">
+                <i class="fa-brands fa-apple text-base"></i>
+                <span class="ml-1">MyApps Studio</span>
+            </div>
+            <div class="text-gray-400 text-[10px] tracking-widest border border-gray-300 px-2.5 py-0.5 rounded-md font-mono">
+                PRODUCTION 2026
+            </div>
+        </div>
+    </nav>
+
+    <header class="max-w-4xl mx-auto text-center pt-24 pb-16 px-6">
+        <h1 class="text-5xl font-extrabold tracking-tight md:text-6xl text-black">
+            samuel佳恩的應用總覽
+        </h1>
+        <p class="mt-4 text-lg text-gray-400 font-normal tracking-tight max-w-xl mx-auto leading-relaxed">
+            為日常學習與創作工作打造的實用工具集。極致純粹，直覺流暢。
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pb-28 flex-grow w-full">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="apple-card rounded-2xl p-8 flex flex-col justify-between min-h-[380px] border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.01)] hover:border-gray-400/80">
+                <div>
+                    <div class="text-red-500 text-2xl mb-8">
+                        <i class="fa-regular fa-file-pdf"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold tracking-tight text-black mb-3">
+                        PDF 輕量壓縮器
+                    </h3>
+                    <p class="text-gray-400 text-sm leading-relaxed font-light">
+                        安全、高隱私的在地端優化工具。純前端重構 PDF 頁面物件並移除冗餘數據，在保障清晰畫質的同時，優雅為檔案瘦身。
+                    </p>
+                </div>
+                <a href="./pdf-compress/index.html" class="apple-btn text-center text-white text-sm font-medium py-3 rounded-full shadow-sm block mt-6">
+                    開啟應用
+                </a>
+            </div>
+
+            <div class="apple-card rounded-2xl p-8 flex flex-col justify-between min-h-[380px] border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.01)] hover:border-gray-400/80">
+                <div>
+                    <div class="text-slate-900 text-2xl mb-8">
+                        <i class="fa-solid fa-circle-nodes"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold tracking-tight text-black mb-3">
+                        幾何物理彈珠台
+                    </h3>
+                    <p class="text-gray-400 text-sm leading-relaxed font-light">
+                        重塑經典的重力遊戲。基於精準的向量碰撞與反彈演算法，搭配簡潔的包浩斯幾何色塊，帶來絲滑、高反應強度的操控快感。
+                    </p>
+                </div>
+                <a href="./pinball/index.html" class="apple-btn text-center text-white text-sm font-medium py-3 rounded-full shadow-sm block mt-6">
+                    開始遊戲
+                </a>
+            </div>
+
+            <div class="apple-card rounded-2xl p-8 flex flex-col justify-between min-h-[380px] border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.01)] hover:border-gray-400/80">
+                <div>
+                    <div class="text-blue-600 text-2xl mb-8">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold tracking-tight text-black mb-3">
+                        TOEIC 模擬測驗
+                    </h3>
+                    <p class="text-gray-400 text-sm leading-relaxed font-light">
+                        專為備考打造的數位測驗環境。內建語音朗讀模擬真實聽力測驗、單選交互與絲滑進度渲染，隨時檢視你的英文核心戰力。
+                    </p>
+                </div>
+                <a href="./toeic/index.html" class="apple-btn text-center text-white text-sm font-medium py-3 rounded-full shadow-sm block mt-6">
+                    進入測驗
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-[#f5f5f7] border-t border-gray-200 text-gray-400 text-[11px] py-8">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row md:justify-between gap-4 text-center md:text-left">
+            <div>&copy; 2026 Jia-en Pan. Creative Digital Studio. 保留一切權利。期末專題作品</div>
+            <div class="flex justify-center md:justify-start gap-6 text-gray-500 font-mono">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOEIC Practice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #f5f5f7; font-family: -apple-system, sans-serif; }
+    </style>
+</head>
+<body class="text-slate-900 min-h-screen flex flex-col items-center pt-24 px-6 antialiased">
+    <div class="w-full max-w-xl mb-8"><a href="../index.html" class="text-xs text-gray-400 hover:text-black transition-colors">← 應用總覽</a></div>
+    
+    <main class="w-full max-w-xl bg-white p-8 rounded-3xl border border-gray-200 shadow-sm">
+        <div id="quizBox">
+            <div class="w-full bg-gray-100 h-1 rounded-full mb-6 overflow-hidden">
+                <div id="progress" class="bg-blue-600 h-full w-0 transition-all duration-300"></div>
+            </div>
+            
+            <div class="flex items-center gap-3 mb-4">
+                <span id="partBadge" class="text-[10px] font-bold tracking-widest text-blue-600 uppercase bg-blue-50 px-2.5 py-1 rounded-md">Listening Part</span>
+                <button id="speakBtn" class="text-xs text-gray-500 hover:text-blue-600 border border-gray-200 rounded-full px-3 py-1 flex items-center gap-1 bg-gray-50 transition-colors">
+                    🔊 播放題目語音
+                </button>
+            </div>
+
+            <h2 id="question" class="text-lg font-bold text-black mb-6 leading-relaxed">載入中...</h2>
+            <div id="options" class="space-y-3"></div>
+        </div>
+
+        <div id="resultBox" class="hidden text-center py-8">
+            <h2 class="text-3xl font-bold text-black mb-2">測驗結算</h2>
+            <p class="text-gray-500 mb-6">本次得分：<span id="score" class="text-blue-600 font-bold">0</span> / 100</p>
+            <button onclick="location.reload()" class="bg-gray-900 hover:bg-black text-white text-xs font-medium py-2.5 px-6 rounded-full transition-colors">再試一次</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
